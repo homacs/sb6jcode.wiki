@@ -2,8 +2,8 @@
 
 This is a (not yet finished) port of the example sources found at https://github.com/openglsuperbible/sb6code using
 * Oracle Java SDK 1.7 (source is 1.6 compliant)
-* LWJGL 3.0.0
-* GLFW 3.0 (part of 
+* [LWJGL](http://www.lwjgl.org) 3.0.0
+* [GLFW](http://www.glfw.org/) 3.0 (inside LWJGL)
 
 ## Requirements
 * Textures and objects:
